@@ -21,12 +21,12 @@ const Footer: IFooterComponent<IFooterProps> = (props) => {
   void props;
 
   return (
-    <footer className="w-full border-t border-white/8 bg-[linear-gradient(180deg,rgba(5,9,20,0.92)_0%,rgba(3,7,18,1)_100%)] px-6 py-12 text-white/70 lg:px-12 font-mono">
+    <footer className="w-full bg-[#050505] px-6 py-12 text-white/70 lg:px-12 border-t border-white/10 font-mono">
       <div className="max-w-7xl mx-auto flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between border-b border-white/10 pb-8">
         {/* Brand Summary */}
         <div className="flex flex-col gap-3">
           <div className="flex items-center gap-3">
-            <div className="flex h-9 w-9 items-center justify-center rounded-lg border border-[#00F0FF]/40 bg-[#00F0FF]/10 text-[#00F0FF]">
+            <div className="flex h-9 w-9 items-center justify-center rounded-xl border border-white/20 bg-white/5 text-white">
               <Cpu className="h-5 w-5" />
             </div>
             <span className="text-base font-extrabold text-white tracking-wider">
@@ -44,9 +44,9 @@ const Footer: IFooterComponent<IFooterProps> = (props) => {
             href={DEVELOPER_PROFILE.github}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-2 rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-white hover:border-[#00F0FF]/40 hover:text-[#00F0FF] transition-all"
+            className="flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-4 py-2 text-white hover:border-white/30 transition-all"
           >
-            <GithubIcon className="h-4 w-4 text-[#00F0FF]" />
+            <GithubIcon className="h-4 w-4 text-white" />
             <span>GITHUB</span>
           </a>
 
@@ -54,15 +54,15 @@ const Footer: IFooterComponent<IFooterProps> = (props) => {
             href={DEVELOPER_PROFILE.linkedin}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-2 rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-white hover:border-[#8B5CF6]/40 hover:text-[#8B5CF6] transition-all"
+            className="flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-4 py-2 text-white hover:border-white/30 transition-all"
           >
-            <LinkedinIcon className="h-4 w-4 text-[#8B5CF6]" />
+            <LinkedinIcon className="h-4 w-4 text-white" />
             <span>LINKEDIN</span>
           </a>
 
           <a
             href={`mailto:${DEVELOPER_PROFILE.email}`}
-            className="flex items-center gap-2 rounded-lg border border-[#00F0FF]/30 bg-[#00F0FF]/10 px-4 py-2 text-[#00F0FF] hover:bg-[#00F0FF] hover:text-[#030712] transition-all font-bold"
+            className="flex items-center gap-2 rounded-xl bg-white px-4 py-2 text-[#050505] hover:bg-neutral-200 transition-all font-bold"
           >
             <Mail className="h-4 w-4" />
             <span>EMAIL</span>
@@ -73,12 +73,12 @@ const Footer: IFooterComponent<IFooterProps> = (props) => {
       {/* Bottom Telemetry & Scroll Top */}
       <div className="max-w-7xl mx-auto pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-white/40">
         <div>
-          © {new Date().getFullYear()} NGUYỄN BẢO TRUNG. BUILT WITH NEXT.JS 16, R3F & TAILWIND.
+          © {new Date().getFullYear()} NGUYỄN BẢO TRUNG. ALL RIGHTS RESERVED.
         </div>
 
         <a
           href="#hero"
-          className="flex items-center gap-1.5 text-white/60 hover:text-[#00F0FF] transition-colors"
+          className="flex items-center gap-1.5 text-white/60 hover:text-white transition-colors"
         >
           <span>BACK TO TOP</span>
           <ArrowUp className="h-3.5 w-3.5" />

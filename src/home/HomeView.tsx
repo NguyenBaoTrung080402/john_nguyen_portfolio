@@ -10,6 +10,7 @@ import { ContactSection } from "@/src/home/sections/ContactSection";
 import { ProjectModal } from "@/components/portfolio/ProjectModal";
 import { CockpitHud } from "@/components/portfolio/CockpitHud";
 import { CursorSpotlight } from "@/components/portfolio/CursorSpotlight";
+import { CosmicSpaceScene } from "@/components/portfolio/CosmicSpaceScene";
 
 const HomeView: IHomeViewComponent<IHomeViewProps> = (props) => {
   void props;
@@ -30,13 +31,17 @@ const HomeView: IHomeViewComponent<IHomeViewProps> = (props) => {
   };
 
   return (
-    <div className="relative flex min-h-screen flex-col overflow-hidden bg-[var(--color-obsidian)] text-white">
-      <div className="pointer-events-none absolute inset-0">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(59,130,246,0.12),transparent_28%),radial-gradient(circle_at_80%_18%,rgba(139,92,246,0.14),transparent_24%),radial-gradient(circle_at_50%_75%,rgba(0,240,255,0.1),transparent_34%)]" />
-        <div className="absolute inset-0 cyber-grid-bg opacity-70" />
-        <div className="absolute inset-x-0 top-0 h-40 bg-[linear-gradient(180deg,rgba(3,7,18,0)_0%,rgba(3,7,18,0.72)_100%)]" />
-      </div>
+    <div className="relative flex min-h-screen flex-col overflow-hidden bg-[#050505] text-white">
+      {/* 3D Deep Space Cosmos & Galaxy Scene */}
+      <CosmicSpaceScene />
+
+      {/* Cyber Grid Overlay */}
+      <div className="pointer-events-none absolute inset-0 cyber-grid-bg opacity-15" />
+
+      {/* Global Mouse Spotlight Beam */}
       <CursorSpotlight />
+
+      {/* Main Sections */}
       <HeroSection />
       <AboutSection />
       <SkillsSection />

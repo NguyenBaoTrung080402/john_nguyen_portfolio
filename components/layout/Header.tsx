@@ -74,7 +74,7 @@ const Header: IHeaderComponent<IHeaderProps> = (props) => {
       <header
         className={`fixed top-0 left-0 right-0 z-[100] transition-all duration-500 ${
           isScrolled
-            ? "border-b border-white/8 bg-[rgba(3,7,18,0.78)] py-3 shadow-[0_24px_80px_-48px_rgba(2,6,23,0.95)] backdrop-blur-2xl"
+            ? "bg-[#050505]/90 border-b border-white/10 py-3 shadow-2xl backdrop-blur-xl"
             : "bg-transparent py-5"
         } ${className ?? ""}`}
       >
@@ -85,11 +85,11 @@ const Header: IHeaderComponent<IHeaderProps> = (props) => {
             onClick={closeMobileMenu}
             className="flex items-center gap-3 group transition-opacity"
           >
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-[#00F0FF]/40 bg-[#00F0FF]/10 text-[#00F0FF] group-hover:border-[#00F0FF] group-hover:shadow-[0_0_15px_rgba(0,240,255,0.4)] transition-all">
+            <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-white/20 bg-white/5 text-white group-hover:border-white transition-all">
               <Cpu className="h-5 w-5" />
             </div>
             <div className="flex flex-col font-mono">
-              <span className="text-sm font-extrabold tracking-wider text-white group-hover:text-[#00F0FF] transition-colors">
+              <span className="text-sm font-extrabold tracking-wider text-white">
                 NGUYỄN BẢO TRUNG
               </span>
               <span className="text-[10px] text-white/40 tracking-widest uppercase">
@@ -109,11 +109,11 @@ const Header: IHeaderComponent<IHeaderProps> = (props) => {
                   href={item.href}
                   onMouseEnter={() => handleMouseEnter(item.label)}
                   onMouseLeave={handleMouseLeave}
-                  className="relative py-1 text-xs font-semibold uppercase tracking-wider text-white/70 hover:text-white transition-colors"
+                  className="relative py-1 text-xs font-semibold uppercase tracking-wider text-white/60 hover:text-white transition-colors"
                 >
                   {item.label}
                   <motion.span
-                    className="absolute bottom-0 left-0 h-[2px] bg-[#00F0FF]"
+                    className="absolute bottom-0 left-0 h-[2px] bg-white"
                     initial={{ width: "0%" }}
                     animate={{
                       width: isHovered ? "100%" : "0%",
@@ -129,7 +129,7 @@ const Header: IHeaderComponent<IHeaderProps> = (props) => {
           <div className="flex items-center gap-4">
             <a
               href="#contact"
-              className="hidden lg:flex items-center gap-2 rounded-lg border border-[#00F0FF]/40 bg-[#00F0FF]/10 px-4 py-2 text-xs font-mono font-bold uppercase tracking-wider text-[#00F0FF] hover:bg-[#00F0FF] hover:text-[#030712] transition-all duration-300 shadow-[0_0_15px_rgba(0,240,255,0.15)]"
+              className="hidden lg:flex items-center gap-2 rounded-xl bg-white px-4 py-2 text-xs font-mono font-bold uppercase tracking-wider text-[#050505] hover:bg-neutral-200 transition-all duration-300 shadow-md"
             >
               <span>CONTACT ME</span>
               <ArrowUpRight className="h-4 w-4" />
@@ -140,7 +140,7 @@ const Header: IHeaderComponent<IHeaderProps> = (props) => {
               type="button"
               onClick={toggleMobileMenu}
               aria-label={isMobileMenuOpen ? "Close Menu" : "Open Menu"}
-              className="flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-white lg:hidden hover:border-[#00F0FF]/40 focus:outline-none"
+              className="flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-white lg:hidden hover:border-white/30 focus:outline-none"
             >
               {isMobileMenuOpen ? (
                 <X className="h-6 w-6 text-white" />
@@ -160,11 +160,11 @@ const Header: IHeaderComponent<IHeaderProps> = (props) => {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
             transition={{ duration: 0.25 }}
-            className="fixed inset-0 z-[130] flex flex-col bg-[#030712]/95 backdrop-blur-2xl lg:hidden"
+            className="fixed inset-0 z-[130] flex flex-col bg-[#050505]/98 backdrop-blur-2xl lg:hidden"
           >
             <div className="flex items-center justify-between border-b border-white/10 px-6 py-4">
               <div className="flex items-center gap-3 font-mono">
-                <div className="flex h-9 w-9 items-center justify-center rounded-lg border border-[#00F0FF]/40 bg-[#00F0FF]/10 text-[#00F0FF]">
+                <div className="flex h-9 w-9 items-center justify-center rounded-lg border border-white/20 bg-white/5 text-white">
                   <Cpu className="h-4 w-4" />
                 </div>
                 <span className="text-sm font-bold text-white">TRUNG.DEV</span>
@@ -191,7 +191,7 @@ const Header: IHeaderComponent<IHeaderProps> = (props) => {
                     <a
                       href={item.href}
                       onClick={closeMobileMenu}
-                      className="text-xl font-bold uppercase tracking-wider text-white/80 hover:text-[#00F0FF] transition-colors"
+                      className="text-xl font-bold uppercase tracking-wider text-white/70 hover:text-white transition-colors"
                     >
                       {item.label}
                     </a>
@@ -203,7 +203,7 @@ const Header: IHeaderComponent<IHeaderProps> = (props) => {
                 <a
                   href="#contact"
                   onClick={closeMobileMenu}
-                  className="flex w-full items-center justify-center gap-2 rounded-lg bg-[#00F0FF] py-3 text-xs font-bold uppercase tracking-wider text-[#030712]"
+                  className="flex w-full items-center justify-center gap-2 rounded-xl bg-white py-3.5 text-xs font-bold uppercase tracking-wider text-[#050505]"
                 >
                   <span>INITIATE CONTACT</span>
                   <ArrowUpRight className="h-4 w-4" />

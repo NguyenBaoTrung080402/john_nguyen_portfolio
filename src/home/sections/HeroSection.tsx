@@ -27,14 +27,12 @@ const HeroSection: IHeroSectionComponent<IHeroSectionProps> = (props) => {
   return (
     <section
       id="hero"
-      className={`relative flex min-h-screen w-full items-center justify-center overflow-hidden px-6 pt-28 pb-16 lg:px-12 ${className ?? ""}`}
+      className={`relative min-h-screen w-full pt-28 pb-16 px-6 lg:px-12 flex items-center justify-center overflow-hidden bg-transparent ${className ?? ""}`}
     >
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_18%_30%,rgba(0,240,255,0.12),transparent_24%),radial-gradient(circle_at_82%_24%,rgba(139,92,246,0.16),transparent_26%),linear-gradient(180deg,rgba(3,7,18,0.22)_0%,rgba(3,7,18,0.74)_100%)]" />
-      <div className="pointer-events-none absolute inset-0 cyber-grid-bg opacity-60" />
-      <div className="pointer-events-none absolute top-1/4 left-1/4 h-96 w-96 rounded-full bg-[#00F0FF]/10 blur-[120px] animate-pulse-glow" />
-      <div className="pointer-events-none absolute bottom-1/4 right-1/4 h-96 w-96 rounded-full bg-[#8B5CF6]/10 blur-[120px] animate-pulse-glow" />
+      {/* Background Soft Glow */}
+      <div className="pointer-events-none absolute top-1/4 left-1/4 h-96 w-96 rounded-full bg-white/5 blur-[140px]" />
 
-      <div className="relative z-10 mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-12 lg:grid-cols-12">
+      <div className="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center z-10">
         {/* Left Column: Hero Copy & Actions */}
         <motion.div
           initial={{ opacity: 0, x: -30 }}
@@ -43,29 +41,29 @@ const HeroSection: IHeroSectionComponent<IHeroSectionProps> = (props) => {
           className="lg:col-span-7 flex flex-col items-start space-y-6"
         >
           {/* Status Badge */}
-          <div className="inline-flex items-center gap-2 rounded-full border border-[#00F0FF]/30 bg-[#0D121F]/80 px-4 py-1.5 font-mono text-xs text-[#00F0FF] backdrop-blur-md shadow-[0_0_15px_rgba(0,240,255,0.15)]">
+          <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-[#0A0A0A]/90 px-4 py-1.5 font-mono text-xs text-white backdrop-blur-md">
             <span className="relative flex h-2 w-2">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#00F0FF] opacity-75" />
-              <span className="relative inline-flex rounded-full h-2 w-2 bg-[#00F0FF]" />
+              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-75" />
+              <span className="relative inline-flex rounded-full h-2 w-2 bg-white" />
             </span>
             <span>{DEVELOPER_PROFILE.status}</span>
           </div>
 
           {/* Headline */}
           <div className="space-y-2">
-            <span className="font-mono text-xs sm:text-sm text-[#00F0FF] tracking-widest uppercase block">
-              HELLO, WORLD // I AM
+            <span className="font-mono text-xs sm:text-sm text-white/50 tracking-widest uppercase block">
+              FULL-STACK ENGINEER & PRODUCT ARCHITECT
             </span>
-            <h1 className="text-4xl sm:text-6xl xl:text-7xl font-extrabold tracking-tight text-white leading-tight">
+            <h1 className="text-4xl sm:text-6xl xl:text-7xl font-extrabold tracking-tight text-white leading-none">
               {DEVELOPER_PROFILE.name}
             </h1>
-            <h2 className="text-xl sm:text-3xl font-bold bg-gradient-to-r from-[#00F0FF] via-[#3B82F6] to-[#8B5CF6] bg-clip-text text-transparent">
+            <h2 className="text-xl sm:text-3xl font-semibold text-neutral-400">
               {DEVELOPER_PROFILE.title}
             </h2>
           </div>
 
-          {/* Professional Subtitle */}
-          <p className="text-sm sm:text-base text-white/70 max-w-2xl leading-relaxed font-sans">
+          {/* Subtitle */}
+          <p className="text-sm sm:text-base text-neutral-400 max-w-2xl leading-relaxed font-sans">
             {DEVELOPER_PROFILE.subtitle}
           </p>
 
@@ -73,7 +71,7 @@ const HeroSection: IHeroSectionComponent<IHeroSectionProps> = (props) => {
           <div className="flex flex-wrap items-center gap-4 pt-2 font-mono text-xs">
             <a
               href="#projects"
-              className="flex items-center gap-2.5 rounded-xl bg-[#00F0FF] px-6 py-3.5 font-bold text-[#030712] transition-all hover:bg-[#5CE1E6] hover:shadow-[0_0_25px_rgba(0,240,255,0.4)] active:scale-95"
+              className="flex items-center gap-2.5 rounded-xl bg-white px-6 py-3.5 font-bold text-[#050505] transition-all hover:bg-neutral-200 active:scale-95 shadow-lg"
             >
               <span>VIEW PROJECTS</span>
               <ArrowRight className="h-4 w-4" />
@@ -82,12 +80,12 @@ const HeroSection: IHeroSectionComponent<IHeroSectionProps> = (props) => {
             <button
               type="button"
               onClick={handleCopyEmail}
-              className="flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-5 py-3.5 text-white hover:border-[#00F0FF]/40 hover:bg-white/10 transition-all active:scale-95"
+              className="flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-5 py-3.5 text-white hover:border-white/30 hover:bg-white/10 transition-all active:scale-95 cursor-pointer backdrop-blur-md"
             >
               {copiedEmail ? (
                 <>
-                  <Check className="h-4 w-4 text-[#10B981]" />
-                  <span className="text-[#10B981]">EMAIL COPIED</span>
+                  <Check className="h-4 w-4 text-white" />
+                  <span className="text-white">EMAIL COPIED</span>
                 </>
               ) : (
                 <>
@@ -105,7 +103,7 @@ const HeroSection: IHeroSectionComponent<IHeroSectionProps> = (props) => {
                 <span className="text-2xl sm:text-3xl font-extrabold text-white">
                   {stat.value}
                 </span>
-                <span className="text-[11px] text-white/50 uppercase tracking-wider">
+                <span className="text-[11px] text-neutral-500 uppercase tracking-wider">
                   {stat.label}
                 </span>
               </div>

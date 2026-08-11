@@ -1,5 +1,7 @@
 interface IThreeCanvasProps extends IBaseComponentProps {
   className?: string;
+  mode?: "planet" | "globe" | "prism" | "orbit" | "hypercube" | "beacon" | "zodiac" | "zodiac_drawing";
+  activeZodiac?: string;
 }
 
 interface IThreeCanvasState {

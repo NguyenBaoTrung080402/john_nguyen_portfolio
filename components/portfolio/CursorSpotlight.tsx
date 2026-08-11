@@ -1,13 +1,9 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 
 const CursorSpotlight: ICursorSpotlightComponent<ICursorSpotlightProps> = (props) => {
   const { className } = props;
-
-  const spotlightRef = useRef<HTMLDivElement>(null);
-  const frameRef = useRef<number | null>(null);
-  const positionRef = useRef({ x: -200, y: -200 });
 
   const [state, setState] = useState<ICursorSpotlightState>({
     x: -200,
@@ -15,28 +11,15 @@ const CursorSpotlight: ICursorSpotlightComponent<ICursorSpotlightProps> = (props
     isVisible: false,
   });
 
-  const { isVisible } = state;
+  const { x, y, isVisible } = state;
 
   useEffect(() => {
-    const updateSpotlight = () => {
-      frameRef.current = null;
-
-      if (!spotlightRef.current) return;
-
-      spotlightRef.current.style.background = `radial-gradient(520px circle at ${positionRef.current.x}px ${positionRef.current.y}px, rgba(0, 240, 255, 0.06), rgba(139, 92, 246, 0.025) 42%, transparent 78%)`;
-    };
-
     const handlePointerMove = (e: PointerEvent) => {
-      positionRef.current = {
+      setState({
         x: e.clientX,
         y: e.clientY,
-      };
-
-      setState((prev) => (prev.isVisible ? prev : { ...prev, isVisible: true }));
-
-      if (frameRef.current === null) {
-        frameRef.current = window.requestAnimationFrame(updateSpotlight);
-      }
+        isVisible: true,
+      });
     };
 
     const handleMouseLeave = () => {
@@ -49,10 +32,6 @@ const CursorSpotlight: ICursorSpotlightComponent<ICursorSpotlightProps> = (props
     return () => {
       window.removeEventListener("pointermove", handlePointerMove);
       document.removeEventListener("mouseleave", handleMouseLeave);
-
-      if (frameRef.current !== null) {
-        window.cancelAnimationFrame(frameRef.current);
-      }
     };
   }, []);
 
@@ -60,8 +39,10 @@ const CursorSpotlight: ICursorSpotlightComponent<ICursorSpotlightProps> = (props
 
   return (
     <div
-      ref={spotlightRef}
-      className={`pointer-events-none fixed inset-0 z-30 transition-opacity duration-300 ${className ?? ""}`}
+      className={`pointer-events-none fixed inset-0 z-30 transition-opacity duration-500 ${className ?? ""}`}
+      style={{
+        background: `radial-gradient(600px circle at ${x}px ${y}px, rgba(255, 255, 255, 0.05), transparent 80%)`,
+      }}
     />
   );
 };

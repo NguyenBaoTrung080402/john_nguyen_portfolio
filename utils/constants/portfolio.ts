@@ -2,7 +2,7 @@ export const DEVELOPER_PROFILE = {
   name: "Nguyễn Bảo Trung",
   alias: "TRUNG.DEV",
   title: "Full-Stack Developer & Product Architect",
-  subtitle: "3+ years engineering high-performance web applications, AI-powered features, robust microservices, and end-to-end digital products.",
+  subtitle: "3+ years engineering high-performance web applications, AI-powered workflows, robust microservices, and end-to-end digital products.",
   location: "Hanoi, Vietnam / Remote",
   status: "SYSTEM: ONLINE // OPEN FOR OPPORTUNITIES",
   bio: "Experienced Full-Stack Developer with a strong product mindset, specialized in building resilient web applications, modern AI workflows (RAG, Vector Search), scalable API architectures, and polished user interfaces. Proven track record across Japanese enterprise clients and fast-paced tech startups.",
@@ -37,50 +37,50 @@ export const SKILL_CATEGORIES = [
 
 export const SKILLS_DATA = [
   // Frontend
-  { name: "React.js", category: "Frontend", level: 95, icon: "Atom", accent: "#61DAFB" },
-  { name: "Next.js", category: "Frontend", level: 92, icon: "Zap", accent: "#00F0FF" },
-  { name: "Vue.js", category: "Frontend", level: 85, icon: "Code", accent: "#42B883" },
-  { name: "TypeScript", category: "Frontend", level: 94, icon: "FileCode", accent: "#3178C6" },
-  { name: "Tailwind CSS", category: "Frontend", level: 96, icon: "Palette", accent: "#38BDF8" },
+  { name: "React.js", category: "Frontend", level: 95, icon: "Atom", accent: "#FFFFFF" },
+  { name: "Next.js", category: "Frontend", level: 92, icon: "Zap", accent: "#FFFFFF" },
+  { name: "Vue.js", category: "Frontend", level: 85, icon: "Code", accent: "#E5E5E5" },
+  { name: "TypeScript", category: "Frontend", level: 94, icon: "FileCode", accent: "#FFFFFF" },
+  { name: "Tailwind CSS", category: "Frontend", level: 96, icon: "Palette", accent: "#E5E5E5" },
 
   // Backend
-  { name: "Node.js", category: "Backend", level: 92, icon: "Server", accent: "#5FA04E" },
-  { name: "Express.js", category: "Backend", level: 90, icon: "Cpu", accent: "#808080" },
-  { name: "NestJS", category: "Backend", level: 90, icon: "Layers", accent: "#E0234E" },
-  { name: "Java Spring Boot", category: "Backend", level: 85, icon: "Shield", accent: "#6DB33F" },
+  { name: "Node.js", category: "Backend", level: 92, icon: "Server", accent: "#FFFFFF" },
+  { name: "Express.js", category: "Backend", level: 90, icon: "Cpu", accent: "#A3A3A3" },
+  { name: "NestJS", category: "Backend", level: 90, icon: "Layers", accent: "#FFFFFF" },
+  { name: "Java Spring Boot", category: "Backend", level: 85, icon: "Shield", accent: "#E5E5E5" },
 
   // Mobile
-  { name: "React Native", category: "Mobile", level: 82, icon: "Smartphone", accent: "#61DAFB" },
-  { name: "Kotlin", category: "Mobile", level: 78, icon: "Smartphone", accent: "#7F52FF" },
+  { name: "React Native", category: "Mobile", level: 82, icon: "Smartphone", accent: "#FFFFFF" },
+  { name: "Kotlin", category: "Mobile", level: 78, icon: "Smartphone", accent: "#A3A3A3" },
 
   // Databases
-  { name: "PostgreSQL", category: "Databases", level: 90, icon: "Database", accent: "#4169E1" },
-  { name: "MySQL", category: "Databases", level: 88, icon: "Database", accent: "#00758F" },
-  { name: "MongoDB", category: "Databases", level: 86, icon: "Database", accent: "#47A248" },
-  { name: "Neo4j", category: "Databases", level: 80, icon: "Share2", accent: "#008CC1" },
-  { name: "Redis", category: "Databases", level: 85, icon: "HardDrive", accent: "#DC382D" },
-  { name: "pgvector", category: "Databases", level: 88, icon: "Box", accent: "#00F0FF" },
+  { name: "PostgreSQL", category: "Databases", level: 90, icon: "Database", accent: "#FFFFFF" },
+  { name: "MySQL", category: "Databases", level: 88, icon: "Database", accent: "#E5E5E5" },
+  { name: "MongoDB", category: "Databases", level: 86, icon: "Database", accent: "#A3A3A3" },
+  { name: "Neo4j", category: "Databases", level: 80, icon: "Share2", accent: "#A3A3A3" },
+  { name: "Redis", category: "Databases", level: 85, icon: "HardDrive", accent: "#E5E5E5" },
+  { name: "pgvector", category: "Databases", level: 88, icon: "Box", accent: "#FFFFFF" },
 
   // AI / LLM
-  { name: "RAG Architecture", category: "AI / LLM", level: 90, icon: "Brain", accent: "#A855F7" },
-  { name: "Embeddings & Vectors", category: "AI / LLM", level: 88, icon: "Sparkles", accent: "#EC4899" },
-  { name: "Vector Search", category: "AI / LLM", level: 88, icon: "Search", accent: "#8B5CF6" },
-  { name: "Prompt Engineering", category: "AI / LLM", level: 92, icon: "Terminal", accent: "#10B981" },
+  { name: "RAG Architecture", category: "AI / LLM", level: 90, icon: "Brain", accent: "#FFFFFF" },
+  { name: "Embeddings & Vectors", category: "AI / LLM", level: 88, icon: "Sparkles", accent: "#E5E5E5" },
+  { name: "Vector Search", category: "AI / LLM", level: 88, icon: "Search", accent: "#FFFFFF" },
+  { name: "Prompt Engineering", category: "AI / LLM", level: 92, icon: "Terminal", accent: "#FFFFFF" },
 
   // DevOps / Cloud
-  { name: "Docker", category: "DevOps / Cloud", level: 86, icon: "Box", accent: "#2496ED" },
-  { name: "AWS S3", category: "DevOps / Cloud", level: 84, icon: "Cloud", accent: "#FF9900" },
+  { name: "Docker", category: "DevOps / Cloud", level: 86, icon: "Box", accent: "#E5E5E5" },
+  { name: "AWS S3", category: "DevOps / Cloud", level: 84, icon: "Cloud", accent: "#A3A3A3" },
 
   // Integrations
-  { name: "Stripe API", category: "Integrations", level: 88, icon: "CreditCard", accent: "#635BFF" },
-  { name: "Google Maps API", category: "Integrations", level: 85, icon: "MapPin", accent: "#4285F4" },
-  { name: "Cloudinary", category: "Integrations", level: 86, icon: "Image", accent: "#3448C5" },
+  { name: "Stripe API", category: "Integrations", level: 88, icon: "CreditCard", accent: "#FFFFFF" },
+  { name: "Google Maps API", category: "Integrations", level: 85, icon: "MapPin", accent: "#E5E5E5" },
+  { name: "Cloudinary", category: "Integrations", level: 86, icon: "Image", accent: "#A3A3A3" },
 
   // Testing
-  { name: "Functional Testing", category: "Testing", level: 92, icon: "CheckCircle", accent: "#10B981" },
-  { name: "API Testing", category: "Testing", level: 94, icon: "Activity", accent: "#00F0FF" },
-  { name: "Integration Testing", category: "Testing", level: 88, icon: "GitMerge", accent: "#F59E0B" },
-  { name: "Regression Testing", category: "Testing", level: 90, icon: "RefreshCw", accent: "#EC4899" },
+  { name: "Functional Testing", category: "Testing", level: 92, icon: "CheckCircle", accent: "#FFFFFF" },
+  { name: "API Testing", category: "Testing", level: 94, icon: "Activity", accent: "#FFFFFF" },
+  { name: "Integration Testing", category: "Testing", level: 88, icon: "GitMerge", accent: "#E5E5E5" },
+  { name: "Regression Testing", category: "Testing", level: 90, icon: "RefreshCw", accent: "#E5E5E5" },
 ];
 
 export const EXPERIENCE_DATA = [
@@ -99,7 +99,7 @@ export const EXPERIENCE_DATA = [
       "Established end-to-end automated testing standards (unit, integration, and API regression testing).",
     ],
     techStack: ["Next.js", "TypeScript", "NestJS", "PostgreSQL", "pgvector", "RAG", "Docker", "Tailwind CSS"],
-    accent: "#00F0FF",
+    accent: "#FFFFFF",
   },
   {
     id: "exp-2",
@@ -116,7 +116,7 @@ export const EXPERIENCE_DATA = [
       "Implemented comprehensive functional and API regression testing pipelines ensuring zero production regressions.",
     ],
     techStack: ["React.js", "Vue.js", "Node.js", "Java Spring Boot", "PostgreSQL", "Redis", "Docker"],
-    accent: "#8B5CF6",
+    accent: "#E5E5E5",
   },
   {
     id: "exp-1",
@@ -132,7 +132,7 @@ export const EXPERIENCE_DATA = [
       "Participated in daily agile standups, code reviews, and automated QA procedures.",
     ],
     techStack: ["React.js", "JavaScript", "Node.js", "Express.js", "MySQL", "Git"],
-    accent: "#10B981",
+    accent: "#A3A3A3",
   },
 ];
 
@@ -153,7 +153,7 @@ export const PROJECTS_DATA = [
       "Automated document generation and cloud file storage via AWS S3.",
     ],
     techStack: ["Next.js", "TypeScript", "NestJS", "PostgreSQL", "Redis", "AWS S3", "Tailwind CSS"],
-    accent: "#00F0FF",
+    accent: "#FFFFFF",
     metrics: "40% efficiency boost in internal workflow approvals",
     liveDemo: "#",
     githubRepo: "#",
@@ -174,7 +174,7 @@ export const PROJECTS_DATA = [
       "Automated regression testing suite covering 90%+ API endpoints.",
     ],
     techStack: ["React.js", "Java Spring Boot", "MySQL", "Docker", "REST API", "Tailwind CSS"],
-    accent: "#8B5CF6",
+    accent: "#E5E5E5",
     metrics: "Sub-100ms response time across 50,000+ daily asset queries",
     liveDemo: "#",
     githubRepo: "#",
@@ -195,7 +195,7 @@ export const PROJECTS_DATA = [
       "Mobile-responsive Progressive Web App (PWA) layout.",
     ],
     techStack: ["Vue.js", "Node.js", "Express.js", "MongoDB", "Google Maps API", "PWA"],
-    accent: "#10B981",
+    accent: "#FFFFFF",
     metrics: "Tracked over 1,200 farmland acres with real-time sensor updates",
     liveDemo: "#",
     githubRepo: "#",
@@ -216,7 +216,7 @@ export const PROJECTS_DATA = [
       "Exportable PDF report cards and official transcript generators.",
     ],
     techStack: ["React.js", "Node.js", "Express.js", "MySQL", "Chart.js", "Tailwind CSS"],
-    accent: "#F59E0B",
+    accent: "#A3A3A3",
     metrics: "Serving 2,000+ students and 150+ faculty members seamlessly",
     liveDemo: "#",
     githubRepo: "#",
@@ -237,7 +237,7 @@ export const PROJECTS_DATA = [
       "Strict Japanese security compliance and audit trail logs.",
     ],
     techStack: ["Java Spring Boot", "React.js", "PostgreSQL", "Neo4j", "WebSockets", "Docker"],
-    accent: "#EC4899",
+    accent: "#FFFFFF",
     metrics: "99.99% system uptime maintained across 24/7 industrial sensors",
     liveDemo: "#",
     githubRepo: "#",
@@ -258,7 +258,7 @@ export const PROJECTS_DATA = [
       "Interactive audio visualizer and waveform recording player.",
     ],
     techStack: ["Next.js", "NestJS", "Redis", "Stripe", "WebSockets", "Tailwind CSS"],
-    accent: "#3B82F6",
+    accent: "#E5E5E5",
     metrics: "Reduced call dispatch latency by 65%",
     liveDemo: "#",
     githubRepo: "#",

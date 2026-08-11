@@ -5,6 +5,8 @@ interface IProjectModalProps extends IBaseComponentProps {
 
 interface IProjectModalState {
   activeTab: "overview" | "architecture" | "highlights";
+  rotateX: number;
+  rotateY: number;
 }
 
 interface IProjectModalComponent<TProps = IProjectModalProps> extends IBaseComponent<TProps> {}

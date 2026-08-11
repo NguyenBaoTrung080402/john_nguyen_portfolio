@@ -24,7 +24,7 @@ const TerminalConsole: ITerminalConsoleComponent<ITerminalConsoleProps> = (props
   const { inputCommand, history } = state;
 
   useEffect(() => {
-    terminalEndRef.current?.scrollIntoView();
+    terminalEndRef.current?.scrollIntoView({ behavior: "smooth" });
   }, [history]);
 
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -132,17 +132,17 @@ Bio       : ${DEVELOPER_PROFILE.bio}`;
   };
 
   return (
-    <div className={`rounded-2xl border border-[#00F0FF]/30 bg-[#0D121F] overflow-hidden shadow-2xl font-mono text-xs ${className ?? ""}`}>
+    <div className={`rounded-2xl border border-white/15 bg-[#0A0A0A] overflow-hidden shadow-2xl font-mono text-xs ${className ?? ""}`}>
       {/* Terminal Titlebar */}
-      <div className="flex items-center justify-between border-b border-white/10 bg-[#131B2E] px-4 py-3">
+      <div className="flex items-center justify-between border-b border-white/10 bg-white/5 px-4 py-3">
         <div className="flex items-center gap-2">
           <div className="flex gap-1.5">
-            <span className="h-3 w-3 rounded-full bg-red-500/80 inline-block" />
-            <span className="h-3 w-3 rounded-full bg-yellow-500/80 inline-block" />
-            <span className="h-3 w-3 rounded-full bg-green-500/80 inline-block" />
+            <span className="h-3 w-3 rounded-full bg-neutral-600 inline-block" />
+            <span className="h-3 w-3 rounded-full bg-neutral-600 inline-block" />
+            <span className="h-3 w-3 rounded-full bg-neutral-600 inline-block" />
           </div>
           <span className="ml-2 text-white/50 text-[11px] flex items-center gap-1.5">
-            <Terminal className="h-3.5 w-3.5 text-[#00F0FF]" /> zsh - trung.nguyen@terminal:~
+            <Terminal className="h-3.5 w-3.5 text-white" /> zsh - trung.nguyen@terminal:~
           </span>
         </div>
 
@@ -153,7 +153,7 @@ Bio       : ${DEVELOPER_PROFILE.bio}`;
               key={cmd}
               type="button"
               onClick={() => handleQuickCommand(cmd)}
-              className="rounded border border-white/10 bg-white/5 px-2 py-0.5 text-white/70 hover:text-[#00F0FF] hover:border-[#00F0FF]/40 transition-all"
+              className="rounded border border-white/10 bg-white/5 px-2 py-0.5 text-neutral-400 hover:text-white hover:border-white/30 transition-all cursor-pointer"
             >
               {cmd}
             </button>
@@ -162,16 +162,16 @@ Bio       : ${DEVELOPER_PROFILE.bio}`;
       </div>
 
       {/* Terminal Body */}
-      <div className="p-4 sm:p-6 h-72 sm:h-80 overflow-y-auto space-y-4 text-white/90">
+      <div className="p-4 sm:p-6 h-72 sm:h-80 overflow-y-auto space-y-4 text-neutral-200">
         {history.map((item) => (
           <div key={item.id} className="space-y-1">
-            <div className="flex items-center gap-2 text-[#00F0FF]">
-              <span className="text-[#10B981]">trung.nguyen@dev</span>
-              <span className="text-white/40">:~$</span>
+            <div className="flex items-center gap-2 text-white">
+              <span className="text-neutral-400">trung.nguyen@dev</span>
+              <span className="text-neutral-600">:~$</span>
               <span className="font-bold text-white">{item.command}</span>
             </div>
             <pre className={`whitespace-pre-wrap leading-relaxed ${
-              item.type === "error" ? "text-red-400" : "text-white/80"
+              item.type === "error" ? "text-neutral-400" : "text-neutral-300"
             }`}>
               {item.output}
             </pre>
@@ -181,18 +181,18 @@ Bio       : ${DEVELOPER_PROFILE.bio}`;
       </div>
 
       {/* Terminal Prompt Input Form */}
-      <form onSubmit={handleSubmit} className="border-t border-white/10 bg-[#080C14] p-3 flex items-center gap-2">
-        <span className="text-[#00F0FF] font-bold">&gt;</span>
+      <form onSubmit={handleSubmit} className="border-t border-white/10 bg-[#050505] p-3 flex items-center gap-2">
+        <span className="text-white font-bold">&gt;</span>
         <input
           type="text"
           value={inputCommand}
           onChange={handleInputChange}
           placeholder="Type 'help', 'skills', 'contact', etc..."
-          className="flex-1 bg-transparent text-white placeholder-white/30 outline-none text-xs font-mono"
+          className="flex-1 bg-transparent text-white placeholder-neutral-600 outline-none text-xs font-mono"
         />
         <button
           type="submit"
-          className="flex items-center gap-1 rounded bg-[#00F0FF]/20 px-3 py-1.5 text-[11px] font-bold text-[#00F0FF] hover:bg-[#00F0FF]/30 border border-[#00F0FF]/40 transition-all"
+          className="flex items-center gap-1 rounded bg-white px-3 py-1.5 text-[11px] font-bold text-[#050505] hover:bg-neutral-200 transition-all cursor-pointer"
         >
           <span>RUN</span>
           <CornerDownLeft className="h-3 w-3" />
