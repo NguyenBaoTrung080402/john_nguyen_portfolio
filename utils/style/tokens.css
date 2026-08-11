@@ -1,0 +1,38 @@
+:root {
+  --color-obsidian: #030712;
+  --color-canvas: #080c14;
+  --color-canvas-elevated: #0b1120;
+  --color-surface-dark: #0d121f;
+  --color-surface-panel: rgba(10, 16, 28, 0.82);
+  --color-surface-glass: rgba(13, 18, 31, 0.65);
+
+  --color-cyan: #00f0ff;
+  --color-cyan-soft: #67e8f9;
+  --color-cyan-glow: rgba(0, 240, 255, 0.25);
+  --color-blue: #3b82f6;
+  --color-violet: #8b5cf6;
+  --color-violet-glow: rgba(139, 92, 246, 0.22);
+  --color-emerald: #10b981;
+  --color-amber: #f59e0b;
+
+  --color-text-primary: #f3f4f6;
+  --color-text-secondary: #9ca3af;
+  --color-text-muted: #6b7280;
+
+  --border-glass: rgba(255, 255, 255, 0.08);
+  --border-glass-strong: rgba(255, 255, 255, 0.14);
+  --border-cyan: rgba(0, 240, 255, 0.3);
+
+  --shadow-cyan-soft: 0 18px 60px -28px rgba(0, 240, 255, 0.32);
+  --shadow-violet-soft: 0 20px 70px -32px rgba(139, 92, 246, 0.3);
+  --shadow-panel: 0 32px 80px -48px rgba(2, 6, 23, 0.9);
+
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --radius-sm: 4px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+}
