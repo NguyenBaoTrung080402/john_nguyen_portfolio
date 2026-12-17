@@ -2,8 +2,9 @@
 
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X, ArrowUpRight, Cpu } from "lucide-react";
+import { Menu, X, ArrowUpRight, Cpu, Code2, Clapperboard } from "lucide-react";
 import { NAV_ITEMS } from "@/utils/constants/portfolio";
+import Link from "next/link";
 
 const Header: IHeaderComponent<IHeaderProps> = (props) => {
   const { className } = props;
@@ -69,6 +70,13 @@ const Header: IHeaderComponent<IHeaderProps> = (props) => {
     }));
   };
 
+  const handleModeChange = () => {
+    window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+    window.setTimeout(() => {
+      window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+    }, 80);
+  };
+
   return (
     <>
       <header
@@ -127,6 +135,14 @@ const Header: IHeaderComponent<IHeaderProps> = (props) => {
 
           {/* Action Area: Desktop Contact CTA & Mobile Hamburger */}
           <div className="flex items-center gap-4">
+            <div className="flex items-center gap-1 rounded-full border border-white/15 bg-white/5 p-1 font-mono text-[10px]" aria-label="Chọn portfolio mode">
+              <Link href="/" onClick={handleModeChange} aria-current="page" className="flex items-center gap-1.5 rounded-full bg-white px-3 py-1.5 font-bold text-[#050505] transition-transform hover:scale-[1.03]">
+                <Code2 className="h-3 w-3" /> DEV
+              </Link>
+              <Link href="/creator" onClick={handleModeChange} className="flex items-center gap-1.5 rounded-full px-3 py-1.5 text-white/60 transition-colors hover:bg-white/10 hover:text-white">
+                <Clapperboard className="h-3 w-3" /> CREATOR
+              </Link>
+            </div>
             <a
               href="#contact"
               className="hidden lg:flex items-center gap-2 rounded-xl bg-white px-4 py-2 text-xs font-mono font-bold uppercase tracking-wider text-[#050505] hover:bg-neutral-200 transition-all duration-300 shadow-md"

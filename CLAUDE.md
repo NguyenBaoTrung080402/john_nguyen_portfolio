@@ -24,7 +24,7 @@ This repo uses GitNexus for code intelligence. Before changing a symbol, use Git
 <!-- gitnexus:start -->
 # GitNexus — Code Intelligence
 
-This project is indexed by GitNexus as **john_nguyen_portfolio** (278 symbols, 389 relationships, 11 execution flows). Use the GitNexus MCP tools to understand code, assess impact, and navigate safely.
+This project is indexed by GitNexus as **john_nguyen_portfolio** (498 symbols, 693 relationships, 29 execution flows). Use the GitNexus MCP tools to understand code, assess impact, and navigate safely.
 
 > If any GitNexus tool warns the index is stale, run `npx gitnexus analyze` in terminal first.
 
